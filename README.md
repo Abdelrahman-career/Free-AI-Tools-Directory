@@ -2,7 +2,7 @@
 
 # 🚀 The Free AI Tools Directory
 
-![Tools Count](https://img.shields.io/badge/Tools%20Count-196-blue.svg)
+![Tools Count](https://img.shields.io/badge/Tools%20Count-197-blue.svg)
 ![License](https://img.shields.io/badge/License-MIT-green.svg)
 [![Contributions Welcome](https://img.shields.io/badge/Contributions-welcome-brightgreen.svg?style=flat)](https://github.com/Abdelrahman-career/Free-AI-Tools-Directory/issues)
 
@@ -121,6 +121,7 @@ You can also check out our official **[Project Roadmap](./ROADMAP.md)** to see w
 | [**Midjourney**](https://www.midjourney.com/) | High-quality artistic image generation via Discord. | GANs, Diffusion Models | Very limited free trial | No | `Image`, `Gen-AI`, `Art` |
 | [**Artbreeder**](https://www.artbreeder.com/) | Blends images to create new, unique artwork and characters. | GANs, Deep Learning | 10 credits per month | No | `Image`, `Art`, `GAN` |
 | [**Canva AI**](https://www.canva.com/features/ai-image-generator/) | AI image and design generation within the Canva platform. | Diffusion Models, LLM | 50 lifetime credits | No | `Image`, `Design` |
+| [**LandscapioAI**](https://www.landscapioai.com/) | Generates AI landscape design visuals and cost estimates for yards. | Computer Vision, LLM | Free to start; no credit card required | No | `Image`, `Design`, `Landscape` |
 | [**PhotoRoom**](https://www.photoroom.com/) | Edits product and portrait photos, removes backgrounds. | Computer Vision | Exports with watermark | No | `Image`, `Editing` |
 | [**Luma AI (Genie)**](https://lumalabs.ai/genie) | Generates 3D models from text prompts. | Text-to-3D Models | 10 free generations per month | No | `3D`, `Text-to-3D` |
 | [**Meshy.ai**](https://www.meshy.ai/) | Converts text and 2D images into 3D assets. | Text-to-3D, Image-to-3D | 100 free credits per month | No | `3D`, `Text-to-3D` |

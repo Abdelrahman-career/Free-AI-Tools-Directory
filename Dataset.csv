@@ -56,6 +56,7 @@ Image & Video,Midjourney,https://www.midjourney.com/,"GANs, Diffusion Models","H
 Image & Video,Artbreeder,https://www.artbreeder.com/,"GANs, Deep Learning","Blends images to create new unique artwork and characters.",Freemium,"10 credits per month",No,"Image,Art,GAN",2025-09-18
 Image & Video,Canva AI,https://www.canva.com/features/ai-image-generator/,"Diffusion Models, LLM","AI image and design generation within the Canva platform.",Freemium,"50 lifetime credits",No,"Image,Design",2025-09-18
 Image & Video,PhotoRoom,https://www.photoroom.com/,"Computer Vision","Edits product and portrait photos removes backgrounds.",Freemium,"Exports with watermark",No,"Image,Editing",2025-09-18
+Image & Video,LandscapioAI,https://www.landscapioai.com/,"Computer Vision, LLM","Generates AI landscape design visuals and cost estimates for yards.",Freemium,"Free to start; no credit card required",No,"Image,Design,Landscape",2026-05-24
 Image & Video,Luma AI (Genie),https://lumalabs.ai/genie,"Text-to-3D Models","Generates 3D models from text prompts.",Freemium,"10 free generations per month",No,"3D,Text-to-3D",2025-09-18
 Image & Video,Meshy.ai,https://www.meshy.ai/,"Text-to-3D, Image-to-3D","Converts text and 2D images into 3D assets.",Freemium,"100 free credits per month",No,"3D,Text-to-3D",2025-09-18
 Automation & Integration,n8n,https://n8n.io/,"Workflow Automation","Connects apps and automates complex workflows.",Freemium,"2500 executions/month (Cloud)",Yes,"Automation,Workflow,Open Source",2025-09-18
