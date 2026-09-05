@@ -158,6 +158,7 @@ You can also check out our official **[Project Roadmap](./ROADMAP.md)** to see w
 | [**Zafu AI**](https://zafu.ai/) | Meditative and calming dialogue chatbot. | LLM | Completely Free | No | `Chatbot`, `Meditation` |
 | [**Abby**](https://abby.gg/ar) | Personalized emotional support and CBT exercises. | LLM, NLP, ML | Powerful free plan | No | `Chatbot`, `CBT`, `Multilingual` |
 | [**Character.AI**](https://character.ai/) | Chat with AI characters for role-playing and support. | LLM | Basic usage is free | No | `Chatbot`, `Role-playing` |
+| [**WSUP AI**](https://wsupai.app/) | Free AI character chat in the browser — no sign up. SFW only. | LLM | Completely Free | No | `Chatbot`, `Role-playing`, `SFW` |
 | [**Poe by Quora**](https://poe.com/) | Chat with multiple AIs (ChatGPT, Claude) in one app. | Multi-LLM Chat | Limited daily usage | No | `Chatbot`, `Multi-LLM` |
 | [**Replika**](https://replika.ai/) | AI companion chatbot for emotional support. | LLM, NLP, ML | Basic usage is free | No | `Chatbot`, `Companion` |
 | [**AI Therapist Free**](https://aitherapy.care/) | Quick emotional support chatbot. | LLM | Completely Free | Yes | `Chatbot`, `Open Source` |
