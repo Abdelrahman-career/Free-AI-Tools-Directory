@@ -50,6 +50,7 @@ You can also check out our official **[Project Roadmap](./ROADMAP.md)** to see w
 | Tool | Primary Use Case | Core Tech | Free Tier Summary | Open Source | Tags |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | [**ChatGPT**](https://chat.openai.com/) | Text generation, assistance, image generation. | LLM, Diffusion Models | Daily usage limits on GPT-3.5 | No | `LLM`, `Image`, `Writing` |
+| [**ResumeAI**](https://withresumeai.com/) | Free ATS checker and AI resume builder. | ATS analysis, LLM | 3/day anonymous, 10/day free account | No | `Resume`, `ATS`, `Career` |
 | [**DeepL**](https://www.deepl.com/) | High-quality text and document translation. | NLP, Translation | Limited character & file translations | No | `Translation`, `Writing` |
 | [**Ideogram**](https://ideogram.ai/) | Generates images with coherent text typography. | Diffusion Models | ~25 images per day | No | `Image`, `Typography` |
 | [**Adobe Firefly**](https://www.adobe.com/sensei/generative-ai/firefly.html) | Generative AI for creative image and text effects. | Diffusion Models | 25 generative credits per month | No | `Image`, `Design` |
